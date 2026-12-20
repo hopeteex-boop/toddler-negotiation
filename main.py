@@ -22,6 +22,7 @@ def validate(line: str) -> None:
     assert "Three more minutes" in line, "the toddler opens with the demand"
     assert "waiting for the other two" in line, "the missing minutes are the whole case"
     assert "you said five yesterday" in line, "yesterday's promise is the evidence"
+    assert line.count("minutes") == 1, "one demand, stated once, like a professional"
     assert len(line) <= MAX_CHARS, f"line exceeds {MAX_CHARS} characters"
 
 
